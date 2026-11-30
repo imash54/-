@@ -1,0 +1,25 @@
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds
+dist/
+build/
+.vite/
+.cache/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Editors
+.vscode/
+.idea/
